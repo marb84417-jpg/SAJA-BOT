@@ -1,4 +1,3 @@
-
 name: SAJA Bot
 
 on:
@@ -31,5 +30,5 @@ jobs:
           APPWRITE_API_KEY: ${{ secrets.APPWRITE_API_KEY }}
           APPWRITE_DATABASE_ID: ${{ secrets.APPWRITE_DATABASE_ID }}
           APPWRITE_TABLE_ID: ${{ secrets.APPWRITE_TABLE_ID }}
+          APPWRITE_PRODUCTS_TABLE_ID: ${{ secrets.APPWRITE_PRODUCTS_TABLE_ID }}
         run: python bot.py
-        
